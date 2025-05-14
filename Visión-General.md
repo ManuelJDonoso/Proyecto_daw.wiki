@@ -16,7 +16,8 @@ Para obtener información detallada sobre componentes individuales, consulta sus
 
 ## Arquitectura del Sistema
 
-![esquema de arquitectura del sistema](https://www.manueldonoso.es/proyecto_daw/assets/imangen_wiki/sistemaarquitectura.png )
+
+![sistemaarquitectura](https://github.com/user-attachments/assets/e9d3d69a-fe8d-4a79-b454-d4d3e19801a0)
 
 
 *Crónicas de Mérida* sigue una arquitectura MVC (Modelo-Vista-Controlador) simplificada con enrutamiento centralizado.  
@@ -29,7 +30,8 @@ Cada subsistema implementa funcionalidades específicas mientras interactúa con
 
 La aplicación implementa un sistema jerárquico de control de acceso basado en roles a través de la jerarquía de clases `Usuario`.
 
-![esquema de roles de usuario](https://www.manueldonoso.es/proyecto_daw/assets/imangen_wiki/UserRoleSystem.png)
+![UserRoleSystem](https://github.com/user-attachments/assets/af7bfa0e-c681-4f88-8e77-66eb3f74e465)
+
 
 
 Cada rol hereda permisos de los roles inferiores y añade capacidades adicionales.
@@ -47,7 +49,8 @@ Cuando un usuario inicia sesión, se instancia la clase apropiada basada en su r
 
 ## Esquema de la Base de Datos
 
-![Esquema de la base de datos](https://www.manueldonoso.es/proyecto_daw/assets/imangen_wiki/esquema_database.png)
+![esquema_database](https://github.com/user-attachments/assets/8b1754a4-d0c4-41ab-8c40-9903390fd43e)
+
 
 
 Los datos de la aplicación se almacenan en una base de datos MySQL con múltiples tablas interconectadas.  
@@ -140,7 +143,8 @@ Crónicas de Mérida se construye con las siguientes tecnologías:
 La aplicación utiliza un enfoque arquitectónico simplificado sin depender de marcos externos, lo que lo hace autocontenido y fácil de implementar.
 
 ### Flujo de datos
-![Esquema flujo de datos](https://www.manueldonoso.es/proyecto_daw/assets/imangen_wiki/FlujoDeDatos.png)
+
+![FlujoDeDatos](https://github.com/user-attachments/assets/ab7023fa-0ba3-48e6-994b-9d6a235d56b1)
 
 Este diagrama ilustra el flujo típico de datos a través de la aplicación. Todas las solicitudes se tramitan a través del router central en index.php, que determina qué vista a cargar en función de la pagparámetro. Las vistas luego interactúan con los modelos, que se comunican con la base de datos.
 
