@@ -7,7 +7,7 @@ Este documento detalla el sistema de enrutamiento central de *Crónicas de Méri
 El sistema de enrutamiento sirve como columna vertebral de la estructura de navegación de la aplicación, determinando qué contenido se muestra a los usuarios.
 
 > Esta página se centra específicamente en el mecanismo de enrutamiento de solicitudes.  
-> Para obtener información sobre la estructura de diseño que trabaja con el sistema de enrutamiento, consulta la sección de [Diseño y Estilo](https://deepwiki.com/ManuelJDonoso/Proyecto_daw/2.2-layout-styling).
+> Para obtener información sobre la estructura de diseño que trabaja con el sistema de enrutamiento, consulta la sección de [Diseño y Estilo](Diseño-y-Estilo).
 
 ## Visión General
 
