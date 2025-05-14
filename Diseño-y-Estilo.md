@@ -1,7 +1,7 @@
 
 # Diseño y Estilo
 
-Este documento detalla el sistema de estilos base y la estructura de diseño de la aplicación *Crónicas de Mérida*. Cubre la estructura HTML fundamental, la organización de CSS y el enfoque de diseño responsivo utilizado en toda la aplicación. Para información sobre el sistema de enrutamiento que completa esta estructura de diseño, consulta la sección de [Sistema de Enrutamiento](https://deepwiki.com/ManuelJDonoso/Proyecto_daw/2.1-routing-system).
+Este documento detalla el sistema de estilos base y la estructura de diseño de la aplicación *Crónicas de Mérida*. Cubre la estructura HTML fundamental, la organización de CSS y el enfoque de diseño responsivo utilizado en toda la aplicación. Para información sobre el sistema de enrutamiento que completa esta estructura de diseño, consulta la sección de [Instalación](Sistema de Enrutamiento).
 
 ## 1. Estructura Básica del Diseño
 
