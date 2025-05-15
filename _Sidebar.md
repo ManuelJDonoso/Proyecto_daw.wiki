@@ -1,4 +1,4 @@
-* [Inicio](Inicio)
+* [Inicio](Home)
 * [Instalación](Instalación)
 * [Arquitectura](Arquitectura)
 * [Roles de Usuario](Roles-de-Usuario)
