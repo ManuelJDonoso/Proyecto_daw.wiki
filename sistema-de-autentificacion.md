@@ -1,6 +1,6 @@
 # Sistema de Autenticación
 
-Este documento detalla los mecanismos de autenticación en la aplicación *Crónicas de Mérida*, cubriendo el inicio de sesión de usuarios, la creación de cuentas y los flujos de restablecimiento de contraseñas. Para información sobre los permisos basados en roles después de la autenticación, consulta la sección [Control de Acceso Basado en Roles](https://deepwiki.com/ManuelJDonoso/Proyecto_daw/3.1-role-based-access-control).
+Este documento detalla los mecanismos de autenticación en la aplicación *Crónicas de Mérida*, cubriendo el inicio de sesión de usuarios, la creación de cuentas y los flujos de restablecimiento de contraseñas. Para información sobre los permisos basados en roles después de la autenticación, consulta la sección [Control de Acceso Basado en Roles](control-de-acceso-basado-en-roles).
 
 ## Descripción General
 
