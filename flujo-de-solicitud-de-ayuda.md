@@ -50,8 +50,6 @@ Las transiciones de los mensajes son:
 4. **Completado**: El administrador marca la conversación como completada, cambiando el indicador `procesando` a 0.
 5. **Eliminación**: Las conversaciones completadas pueden ser eliminadas permanentemente.
 
-Fuentes: [src/www/controllers/notificacion.php](https://github.com/ManuelJDonoso/Proyecto_daw/blob/main/src/www/controllers/notificacion.php)
-
 ## Estructura de la Base de Datos
 
 El sistema de solicitudes de ayuda utiliza varias tablas y vistas de base de datos para gestionar el flujo de mensajes.
@@ -64,7 +62,6 @@ El sistema de solicitudes de ayuda utiliza varias tablas y vistas de base de dat
 | `vista_notificacion_procesando`      | Vista para notificaciones en proceso                   | `id`, `dirigido_a_id`, `dirigido_a_nombre`, `de_id`, `de_nombre`, `mensaje_original`, `mensaje`, `fecha`, `procesando` |
 | `vista_notificacion_procesando_finalizado` | Vista para notificaciones completadas          | Similar a la anterior pero con `procesando=0` |
 
-Fuentes: [src/www/controllers/notificacion.php](https://github.com/ManuelJDonoso/Proyecto_daw/blob/main/src/www/controllers/notificacion.php) [src/www/controllers/cargar_mensaje.php](https://github.com/ManuelJDonoso/Proyecto_daw/blob/main/src/www/controllers/cargar_mensaje.php)
 
 ## Flujo de Mensajes
 
