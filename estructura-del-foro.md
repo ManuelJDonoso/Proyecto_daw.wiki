@@ -2,7 +2,7 @@
 
 ## Propósito y Alcance
 
-Este documento detalla la arquitectura estructural del sistema de foros en *Crónicas de Mérida*. Explica la organización jerárquica de los componentes del foro (categorías, temas y publicaciones), su representación en la base de datos y cómo se muestran en la interfaz de usuario. Para información sobre la interacción del usuario con el sistema de foros, consulta [Interacción del Foro](https://deepwiki.com/ManuelJDonoso/Proyecto_daw/4.2-forum-interaction).
+Este documento detalla la arquitectura estructural del sistema de foros en *Crónicas de Mérida*. Explica la organización jerárquica de los componentes del foro (categorías, temas y publicaciones), su representación en la base de datos y cómo se muestran en la interfaz de usuario. Para información sobre la interacción del usuario con el sistema de foros, consulta [Interacción del Foro](interacion-en-el-foro).
 
 ## Jerarquía del Foro
 
